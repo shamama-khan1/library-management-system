@@ -6,7 +6,7 @@ books = [
     {"id": 1, "title": "Python Programming", "author": "John Smith", "status": "Available"},
     {"id": 2, "title": "Clean Code", "author": "Robert Martin", "status": "Available"},
     {"id": 3, "title": "Database Systems", "author": "Thomas Connolly", "status": "Issued"},
-    {"id": 4, "title": "Artificial Intelligence", "author": "Stuart Russell", "status": "Available"}
+    {"id": 4, "title": "Artificial Intelligence", "author": "Stuart Russell", "status": "Available"},
      {"id": 5, "title": "cloud computing", "author": "Stuart Russell", "status": "Available"}
 ]
 
